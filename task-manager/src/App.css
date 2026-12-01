@@ -1,0 +1,62 @@
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  color: var(--color-primary-dark);
+}
+
+.app-subtitle {
+  margin-top: 6px;
+  color: var(--color-text-soft);
+  font-size: 0.95rem;
+}
+
+.app-main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  padding: 22px 24px;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+  color: var(--color-text);
+}
+
+.list-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.task-stats {
+  font-size: 0.82rem;
+  color: var(--color-text-soft);
+}
+
+/* Tablet and up: form beside the list */
+@media (min-width: 760px) {
+  .app-main {
+    grid-template-columns: 300px 1fr;
+    align-items: start;
+  }
+}

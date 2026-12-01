@@ -1,0 +1,52 @@
+:root {
+  /* Soft pastel palette */
+  --color-bg: #f6f3fb;
+  --color-surface: #ffffff;
+  --color-primary: #a78bfa;
+  --color-primary-dark: #8b6cf0;
+  --color-mint: #bdeedd;
+  --color-peach: #ffd9b3;
+  --color-pink: #ffd0dc;
+  --color-text: #352f44;
+  --color-text-soft: #76708c;
+  --color-border: #ece7f6;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --shadow-soft: 0 6px 20px rgba(167, 139, 250, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Inter", "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: "Poppins", "Inter", sans-serif;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+textarea {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--color-pink);
+}
